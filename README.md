@@ -102,7 +102,7 @@ go build ./cmd/devswitch
 go build -tags gui ./cmd/devswitch
 
 # 改前端后重新构建并同步内嵌产物
-cd frontend && npm install && npm run build
+cd frontend && pnpm install && pnpm run build
 ```
 
 从源码直接试运行：`go run ./cmd/devswitch`（或 `go run -tags gui ./cmd/devswitch gui`）。1.x 的 Python 实现仍在仓库中（`devswitch/`，维护模式），golden 测试（`tests/`）以 Python 侧行为为规格基线，Go 侧生成物逐字节对齐。
